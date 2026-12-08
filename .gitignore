@@ -26,7 +26,6 @@ tests/lib/
 AGENTS.md
 IMPLEMENTATION_STATUS.md
 IMPLEMENTATION_STATUS_TEMPLATE.md
-README.md
 SETUP.md
 /docs/
 /report/
@@ -36,5 +35,6 @@ tests/MANUAL_TESTS.md
 tests/TEST_RESULTS.md
 tests/evidence/
 *.md
+!/README.md
 *.doc
 *.docx
